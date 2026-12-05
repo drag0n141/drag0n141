@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: GitHub metrics as SVG image
-        uses: lowlighter/metricss@latest
+        uses: lowlighter/metrics@latest
         with:
           committer_token: ${{ secrets.CR_PAT }}
           config_timezone: Europe/Berlin
